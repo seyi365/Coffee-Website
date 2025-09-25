@@ -1,3 +1,4 @@
+const navLinks = document.querySelectorAll(".nav-menu .nav-link");
 const menuOpenButton = document.querySelector("#menu-open-button");
 const menuCloseButton = document.querySelector("#menu-close-button");
 
@@ -6,9 +7,14 @@ menuOpenButton.addEventListener("click" , () => {
   document.body.classList.toggle("show-mobile-menu");
 });
 
-// close the mobile menu when the close button is clicked
+// close menu when the close button is clicked
 menuCloseButton.addEventListener("click", () => menuOpenButton.
 click());
+
+// close menu when the na link is clicked
+navLinks.forEach(link => {
+  link.addEventListener("click", () => menuOpenButton.click());
+})
 
 // initialize Swiper //
 const swiper = new Swiper('.slider-wrappper', {
@@ -20,7 +26,7 @@ const swiper = new Swiper('.slider-wrappper', {
   pagination: {
     el: '.swiper-pagination',
     clickable: true,
-     dynamicBullets: true, 
+    dynamicBullets: true, 
   },
 
   // Navigation arrows
