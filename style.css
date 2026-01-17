@@ -617,8 +617,12 @@ header .navbar {
 @media screen and (max-width: 640px) {
   .menu-section .menu-list {
     gap: 60px;
-    margin-left: 60px ;
+   
   }
+  
+.menu-section .menu-list .menu-item .text{
+  max-width: 70%;
+}
    .menu-section .menu-list .menu-item,
    .gallery-section .gallery-list .gallery-item  {
     width: 100%;
